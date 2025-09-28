@@ -1,0 +1,60 @@
+.AddEmployee{
+  width: 60%;
+  margin-left: 100px;
+  display: flex;
+  flex-direction: column;
+  padding: 60px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+}
+
+
+.AddEmployee_form_containiar_form{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+  
+}
+.AddEmployee_form_containiare h1{
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+.AddEmployee_form_containiare {
+  width: 100%;
+}
+.AddEmployee_form_containiar_form input{
+  padding: 10px;
+  width: 90%;
+  outline: none;
+  background-color: #fff;
+}
+.AddEmployee_form_containiar_form select{
+   padding: 10px;
+  width: 98%;
+
+  background-color: #fff; 
+}
+.AddEmployee_form_containiar_form button{
+  padding: 15px 20px;
+  width: 50%;
+  background-color: rgb(238, 13, 9);
+  color: #fff;
+  border: none;
+
+}
+.AddEmployee_form_containiar_form button:hover{
+
+  background-color: rgb(59, 54, 54);
+  cursor: pointer;
+ 
+
+}
+.error{
+  margin-top: 10px;
+  text-align: center;
+  color: red;
+}

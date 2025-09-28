@@ -1,0 +1,32 @@
+.header{
+display: flex;
+align-items: center;
+}
+.header p{
+  margin: 0 10px;
+}
+.Enjoye{
+background-color: rgb(238,13,9);
+width: 20%;
+height: 50px;
+display: flex;
+align-items: center;
+color: white;
+
+}
+
+
+.Days{
+background-color: rgb(8,25,74);
+display: flex;
+gap: 700px;
+height: 50px;
+display: flex;
+align-items: center;
+color: white;
+
+width: 80%;
+}
+.user {
+
+}

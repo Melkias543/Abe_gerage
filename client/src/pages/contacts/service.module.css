@@ -1,0 +1,57 @@
+
+.sevice{
+  display: flex;
+  margin: 20px;
+  padding: 30px;
+  gap: 100px;
+}
+
+
+.map{ 
+  width:50%;
+}
+
+
+.ourAddress{
+width: 50%;
+}
+.ourAddress h2::after{
+  content: "";
+  width: 60px;
+  margin-left: 20px;
+height: 3px;
+  display: inline-block;
+  background-color: rgb(238, 13, 9);
+}
+.ourAddress h1 {
+  font-size: 38px;
+font-weight: 700;
+line-height: 47.5px;
+color: rgb(6, 23, 91);
+}
+.ourAddress p{
+font-size: 24px;
+font-weight: 400;
+line-height: 30px;
+color: rgb(0, 22, 89);
+}
+.contacts {
+font-size: 18px;
+font-weight: 400;
+line-height: 26px;
+color: rgb(121, 121, 121);
+display: flex;
+flex-direction: column;
+gap: 20px;
+margin-top: 80px;
+}
+.contacts p:first-child{
+  display: flex;
+  align-items: center;
+  align-items: center;
+
+/* color: rgb(238, 13, 9); */
+}
+.contacts span{
+  margin-left: 10px;
+}

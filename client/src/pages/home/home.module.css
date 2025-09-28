@@ -1,0 +1,511 @@
+
+.banner{
+background-image: url('../../assets//images/Banner.jpg');
+width: 100%;
+height: 70vh;
+background-image: c;
+color: white;
+}
+
+.banner_content {
+  padding-top: 100px;
+  padding-left: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.banner_content h3{
+  font-size: 22px;
+font-weight: 400;
+line-height: 27.5px;
+}
+.banner_content h1{
+font-size: 60px;
+font-weight: 700;
+line-height: 60px;
+color: rgb(255, 255, 255);
+}
+.video_Tap {
+  display: flex;
+  gap: 20px;
+}
+.video_Tap p{
+  font-size: 15px;
+font-weight: 400;
+line-height: 26px;
+color: rgb(255, 255, 255);
+}
+
+.video_Tap span{
+color: rgb(238, 13, 9);
+display: flex;
+align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.exprience{
+  display: flex;
+  margin: 40px;
+  margin-top: 70px;
+}
+
+.image_container {
+  display: flex;
+  gap: 10px;
+}
+.images{
+  width: 45%;
+}
+.desc_exprience{
+  width: 55%;
+}
+
+
+.desc_exprience h3{
+  font-size: 20px;
+font-weight: 400;
+line-height: 25px;
+color: rgb(0, 22, 89);
+}
+.desc_exprience h1{
+  font-size: 38px;
+font-weight: 700;
+line-height: 47.5px;
+color: rgb(6, 23, 91);
+}
+
+.desc_exprience p{
+font-size: 18px;
+font-weight: 400;
+line-height: 26px;
+color: rgb(121, 121, 121);
+}
+
+.desc_exprience button{
+  padding: 20px 25px;
+  font-size: 20px;
+  background-color: rgb(238, 13, 9);
+  border: none;
+  color: white;
+}
+.desc_exprience button:hover{
+ background-color: rgb(148, 21, 19);
+}
+
+.exp_years{
+  /* border: 1px solid rgb(70, 70, 70); */
+  width: 100px;
+  padding: 0px 10px;
+  height: 150px;
+  color: rgb(238, 13, 9);
+  background-color: rgb(255,255,255);
+  background: white;
+  box-shadow: 2px 2px 2px 2px  rgb(235, 236, 237);
+  margin-top: -75px;
+  margin-left: 380px;
+  opacity: 0.9;
+  z-index: 1000;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.service{
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+margin: auto;
+background-color: rgb(243,242,245);
+background-image: url('../../assets/images/bg.png');
+margin: 20px 10px;
+padding: 80px 20px;
+}
+.service h1{
+font-size: 40px;
+font-weight: 700;
+line-height: 50px;
+color: rgb(6, 23, 91);
+}
+.service p{
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+font-weight: 400;
+line-height: 26px;
+color: rgb(121, 121, 121);
+}
+.common_For_containar{
+box-shadow: 2px 2px 2px rgb(71, 57, 57);
+  width: 400px;
+  height: 150px;
+  background-color: white;
+  opacity: 0.7;
+  padding: 20px 20px; 
+  border-bottom: 2px solid rgb(238, 13, 9); 
+}
+.common_For_containar:hover{
+ box-shadow: 0 10px 10px -10px black;
+
+  cursor: pointer;
+}
+.common_For_containar div{
+  padding: 20px;
+}
+.common_For_containar h3{
+font-size: 12px;
+font-weight: 400;
+line-height: 15px;
+color: rgb(0, 22, 89);
+}
+.common_For_containar h1{
+font-size: 26px;
+font-weight: 700;
+line-height: 32.5px;
+color: rgb(0, 22, 89);
+}
+
+.common_For_containar p{
+font-size: 13px;
+font-weight: 500;
+line-height: 27.2px;
+color: rgb(238, 13, 9);
+
+}
+.p_btn{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.p_btn span{
+  /* display: flex; */
+  
+ align-items: center;
+margin-top: 8px;
+ margin-left: 10px;
+}
+.Main_containiare{
+  margin-top: 20px;
+  display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+
+/* grid-template-areas: 300px 1fr;
+grid-template-rows: 300px 1fr; */
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.quality_Service{
+height: 60vh;
+display: flex;
+margin-top: 100px;
+}
+
+.left{
+background-color: rgb(238, 13, 9);
+color: white;
+width: 50%;
+height: 60vh;
+
+}
+.left div{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 60px;
+gap: 20px;
+}
+.left h1{
+  font-size: 50px;
+font-weight: 700;
+line-height: 56.25px;
+color: rgb(255, 255, 255);
+}
+
+.left p{
+  font-size: 18px;
+font-weight: 400;
+line-height: 26px;
+color: rgb(255, 255, 255);
+}
+
+
+
+
+.right {
+   
+    width: 50%;
+   height: 60vh;
+  
+}
+
+.right img{
+  width: 100%;
+  height: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.leader{
+display: flex;
+margin-top: 80px;
+gap: 40px;
+padding: 40px;
+}
+
+.Why_chose_us{
+width: 50%;
+
+}
+.Additional_wrappe{
+width: 50%;
+}
+.Additional_service{
+
+  display: flex;
+  gap: 100px;
+}
+.Additional_wrapper h1{
+  font-size: 40px;
+font-weight: 700;
+line-height: 50px;
+color: rgb(6, 23, 91);
+margin-bottom:40px ;
+}
+.Why_chose_us h1 {
+  margin-bottom:40px ;
+  font-size: 40px;
+font-weight: 700;
+line-height: 50px;
+color: rgb(6, 23, 91);
+}
+.Why_chose_us p{
+  font-size: 18px;
+font-weight: 400;
+line-height: 26px;
+color: rgb(121, 121, 121);
+margin-bottom: 20px;
+}
+
+.Additional_service li{
+ font-family:  sans-serif;
+font-size: 18px;
+font-weight: 400;
+line-height: 27.2px;
+color: rgb(34, 34, 34);
+list-style:none;
+/* line-height: 20px; */
+
+
+}
+
+.Why_chose_us  li{
+  font-size: 24px;
+font-weight: 700;
+line-height: 30px;
+color: rgb(23, 43, 86);
+height:80px;
+border-bottom: 2px solid lightgray;
+border-top: 2px solid lightgray;
+display: flex;
+list-style: none;
+align-items: center;
+
+}
+.Why_chose_us span{
+  color: rgb(238, 13, 9);
+margin-left: 10px;
+margin-right: 20px;
+}
+
+.Additional_service span{
+  color: rgb(238, 13, 9);
+margin-left: 10px;
+margin-right: 10px;
+/* display: flex; */
+
+align-items: center; 
+}
+
+
+
+
+
+
+
+
+
+
+
+.to_End{
+background-image: url('../../assets/images/carBG.png');
+height: 80vh;
+
+background-repeat: no-repeat;
+background-size: cover;
+color: white;
+}
+.to_End_div{
+  padding: 110px;
+  
+
+}
+.to_End_div h3{
+font-size: 22px;
+font-weight: 400;
+line-height: 27.5px;
+color: rgb(255, 255, 255);
+}
+.to_End_div h1{
+  font-size: 60px;
+font-weight: 700;
+line-height: 60px;
+width: 50%;
+margin-top: 20px;
+margin-bottom: 20px;
+color: rgb(255, 255, 255);
+}
+.to_End_div_div{
+ display: flex;
+ gap: 10px;
+
+}
+.to_End_div_div p{
+  font-size: 15px;
+font-weight: 400;
+line-height: 26px;
+color: rgb(255, 255, 255);
+}
+.to_End_div_div span{
+  color: rgb(238, 13, 9);
+}
+.to_End h3::after{
+  content: "";
+  display: inline-block;
+  width: 50px;
+  height: 3px;
+  background-color: rgb(238, 13, 9);
+  margin-left: 10px;
+}
+
+
+
+
+
+/* import { FaArrowRightLong } from "react-icons/fa6"; */
+.red_wrapper{
+  width: 100%;
+  height: 40vh;
+
+}
+.Red{
+  background-color: rgb(238, 13, 9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  width: 90%;
+  height: 30vh;
+  margin-top: 80px;
+  color: white;
+  gap: 50px;
+}
+.Red h1{
+  font-size: 35px;
+font-weight: 700;
+line-height: 43.75px;
+color: rgb(255, 255, 255);
+}
+.Red p{
+  font-size: 18px;
+font-weight: 400;
+line-height: 26px;
+color: rgb(255, 255, 255);
+}
+.Red button{
+  padding: 25px 50px;
+  border: none;
+  font-size: 16px;
+font-weight: 700;
+line-height: 24px;
+}
+.Red button span{
+  margin-left: 10px;
+}
+.Red button:hover{
+  background-color: rgb(168, 13, 10);
+  color: white;
+}

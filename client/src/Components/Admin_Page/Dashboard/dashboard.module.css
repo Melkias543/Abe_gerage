@@ -1,0 +1,43 @@
+.DashBoard{
+
+width: 30%;
+gap: 100px;
+height: 100%;
+padding-bottom: 100px;
+}
+
+.Dash_Containiar{
+  display: flex;
+/* align-items: center; */
+gap: 50px;
+
+}
+.outlet{
+  width: auto;
+}
+.Admin_menu{
+  width: 100%;
+  background-color: rgb(8,25,74);
+/* margin-left: 20px; */
+margin-right: 20px;
+  color: white;
+  padding-bottom: 100%;
+}
+.Admin_menu h1{
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  color: rgb(200, 200, 213);
+  background-color: rgb(22, 27, 43);
+  font-size: 20px;
+}
+.Admin_menu ul{
+  width: 100%;
+  margin: 20px;
+  list-style: none;
+}
+.Admin_menu ul li{
+  border-bottom: 1px solid white;
+  border-top: 1px solid white;
+  padding: 10px 0px;
+}

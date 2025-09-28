@@ -1,0 +1,110 @@
+
+.red{
+
+  width: 50px;
+  height: 3px;
+  background-color: rgb(238, 13, 9);
+}
+.display_inline_block{
+  display: inline-block;
+   display: flex;
+ align-items: self-end; 
+  gap: 20px; 
+}
+.display_inline_block h1{
+  color: rgb(11, 23, 135);
+}
+
+.serviceCOntainar{
+  /* background-image: url('../../../assets/images/bg.png'); */
+  background-color: rgba(227, 226, 226, 0.456);
+margin: 25px;
+padding: 20px;
+}
+/* serviceCOntainar */
+.serviceCOntainarspecial{
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color:rgba(93, 91, 91, 0.835);
+}
+.eachServiceContainar{
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+
+}
+.single_service{
+  margin-top: 20px;
+  background-color:rgb(255, 255, 255);
+  padding: 20px;
+  box-shadow: 2px 2px 2px  rgb(143, 141, 141);
+  height: 50px;
+}
+.single_service h3{
+  color: rgb(11, 23, 135);
+  margin-bottom: 4px;
+}
+
+.Add_service{
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  background-color: #fff;
+  gap: 20px;
+}
+.Add_service_div{
+  display: flex;
+  gap: 10px;
+  align-items: self-end;
+}
+.Add_service_div div{
+  width: 50px;
+  background-color: rgb(238, 13, 9);
+  height: 2px;
+
+
+}
+.Add_service_div h3{
+  color: rgb(11, 23, 135);
+
+}
+.Add_service input{
+  padding: 10px;
+  width: 80%;
+ outline: none;
+}
+.Add_service textarea{
+  padding: 10px;
+  width: 80%;
+  height: 100px;
+ outline: none;
+}
+.Add_service textarea::placeholder{
+color: rgb(180 180 180);
+}
+.Add_service input::placeholder{
+color: rgb(180 180 180);
+}
+.Add_service button{
+  margin-top: 5px;
+  padding: 20px;
+  width: 20%;
+  border: none;
+  background-color:rgb(238, 13, 9);
+  color: #fff;
+}
+.Add_service button:hover{
+  background-color: rgb(154, 35, 35);
+}
+.Add_service_div_flex{
+
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+.Add_service_div_flex div{
+  display: flex;
+
+  gap: 10px;
+}

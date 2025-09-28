@@ -1,0 +1,32 @@
+.login {
+  margin-top: 5%;
+  margin-left: 20%;
+  margin-bottom: 5%;
+}
+.login h1 {
+  color: rgb(8, 25, 74);
+}
+.innerLogin_form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 4%;
+  width: 40%;
+  gap: 15px;
+}
+.innerLogin_form input {
+  padding: 15px;
+  outline: none;
+  border-radius: 5px;
+}
+.innerLogin_form button {
+  color: white;
+  background-color: rgb(238, 13, 9);
+  width: 20%;
+  padding: 15px;
+  border: none;
+  margin-top: 2%;
+}
+.innerLogin_form button:hover {
+  background-color: #f25050;
+  cursor: pointer;
+}
